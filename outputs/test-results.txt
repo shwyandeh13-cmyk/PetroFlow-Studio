@@ -1,0 +1,68 @@
+test_benchmarks (test_design.DesignTests.test_benchmarks) ... ok
+test_case_round_trip (test_design.DesignTests.test_case_round_trip) ... ok
+test_economics_balance (test_design.DesignTests.test_economics_balance) ... ok
+test_economics_constraint_filter (test_design.DesignTests.test_economics_constraint_filter) ... ok
+test_economics_zero_discount (test_design.DesignTests.test_economics_zero_discount) ... ok
+test_external_reference (test_design.DesignTests.test_external_reference) ... ok
+test_full_study (test_design.DesignTests.test_full_study) ... ok
+test_mixture (test_design.DesignTests.test_mixture) ... ok
+test_no_crossing (test_design.DesignTests.test_no_crossing) ... ok
+test_no_extrapolation (test_design.DesignTests.test_no_extrapolation) ... ok
+test_npsha (test_design.DesignTests.test_npsha) ... ok
+test_operating_point (test_design.DesignTests.test_operating_point) ... ok
+test_pump_interpolation (test_design.DesignTests.test_pump_interpolation) ... ok
+test_pump_series_parallel (test_design.DesignTests.test_pump_series_parallel) ... ok
+test_pure_phase_limit (test_design.DesignTests.test_pure_phase_limit) ... ok
+test_baseline (test_hydraulics.HydraulicsTests.test_baseline) ... ok
+test_boosted_screen (test_hydraulics.HydraulicsTests.test_boosted_screen) ... ok
+test_booster_location_infeasible_suction (test_hydraulics.HydraulicsTests.test_booster_location_infeasible_suction) ... ok
+test_fixed_pump_jump (test_hydraulics.HydraulicsTests.test_fixed_pump_jump) ... ok
+test_flow_limit (test_hydraulics.HydraulicsTests.test_flow_limit) ... ok
+test_fluid_helpers (test_hydraulics.HydraulicsTests.test_fluid_helpers) ... ok
+test_invalid_inputs (test_hydraulics.HydraulicsTests.test_invalid_inputs) ... ok
+test_kinetic_change_and_balance (test_hydraulics.HydraulicsTests.test_kinetic_change_and_balance) ... ok
+test_local_high_point (test_hydraulics.HydraulicsTests.test_local_high_point) ... ok
+test_methods (test_hydraulics.HydraulicsTests.test_methods) ... ok
+test_no_flow_thermal_warning (test_hydraulics.HydraulicsTests.test_no_flow_thermal_warning) ... ok
+test_pressure_ceiling (test_hydraulics.HydraulicsTests.test_pressure_ceiling) ... ok
+test_segmentation_equivalent (test_hydraulics.HydraulicsTests.test_segmentation_equivalent) ... ok
+test_sensitivity (test_hydraulics.HydraulicsTests.test_sensitivity) ... ok
+test_static_insufficiency (test_hydraulics.HydraulicsTests.test_static_insufficiency) ... ok
+test_theoretical_negative_pressure (test_hydraulics.HydraulicsTests.test_theoretical_negative_pressure) ... ok
+test_thermal_constant_u (test_hydraulics.HydraulicsTests.test_thermal_constant_u) ... ok
+test_thermal_grid (test_hydraulics.HydraulicsTests.test_thermal_grid) ... ok
+test_transition (test_hydraulics.HydraulicsTests.test_transition) ... ok
+test_uniform_minimum_diameter (test_hydraulics.HydraulicsTests.test_uniform_minimum_diameter) ... ok
+test_units_roundtrip (test_hydraulics.HydraulicsTests.test_units_roundtrip) ... ok
+test_zero_flow (test_hydraulics.HydraulicsTests.test_zero_flow) ... ok
+test_assets_and_defaults (test_server.ServerTests.test_assets_and_defaults) ... ok
+test_compare_and_validation (test_server.ServerTests.test_compare_and_validation) ... ok
+test_invalid_input_status (test_server.ServerTests.test_invalid_input_status) ... ok
+test_run_and_change_inputs (test_server.ServerTests.test_run_and_change_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 0.733s
+
+OK
+[PetroFlow] "GET / HTTP/1.1" 200 -
+[PetroFlow] "GET /app.js HTTP/1.1" 200 -
+[PetroFlow] "GET /style.css HTTP/1.1" 200 -
+[PetroFlow] "GET /api/defaults HTTP/1.1" 200 -
+[PetroFlow] "POST /api/compare HTTP/1.1" 200 -
+[PetroFlow] "GET /api/validation HTTP/1.1" 200 -
+[PetroFlow] "POST /api/run HTTP/1.1" 400 -
+[PetroFlow] "POST /api/run HTTP/1.1" 200 -
+[PetroFlow] "POST /api/run HTTP/1.1" 200 -
+PASS Original v1.0 outlet regression (independent recorded value): 6.8235465 bar
+PASS Laminar Hagen–Poiseuille analytic pressure loss: 6036.09858 Pa
+PASS Colebrook equation residual: 8.8817842e-16 dimensionless
+PASS Mechanical pressure balance closure: 9.31322575e-10 Pa
+PASS Closed-form heat-loss solution: 28.7070602 °C
+PASS Original unboosted outlet target root: 0.0175752876 m³/s
+Rendered: overview
+Rendered: route
+Rendered: pump
+Rendered: economics
+Rendered: multi
+Rendered: validation
+UI template and CSV checks passed.

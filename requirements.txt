@@ -1,0 +1,2 @@
+# Optional CLI PNG export. Core model and app.py require only Python 3.10+.
+matplotlib>=3.7,<4

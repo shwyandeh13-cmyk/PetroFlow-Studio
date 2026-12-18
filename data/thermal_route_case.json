@@ -1,0 +1,62 @@
+{
+  "flow": 0.02,
+  "inlet_pa": 2500000.0,
+  "required_pa": 1000000.0,
+  "fluid": {
+    "density": 850.0,
+    "viscosity": 0.01,
+    "reference_temperature_c": 40.0,
+    "viscosity_beta": 0.035,
+    "heat_capacity": 2000.0,
+    "phase_limit_abs_pa": 101325.0,
+    "name": "Crude oil"
+  },
+  "segments": [
+    {
+      "length": 4000,
+      "diameter": 0.15,
+      "roughness": 4.5e-05,
+      "elevation_change": 85,
+      "minor_k": 3,
+      "ambient_c": 20.0,
+      "heat_transfer_u": 3,
+      "pump_head_m": 0.0,
+      "pump_efficiency": 0.75,
+      "name": "Rising section"
+    },
+    {
+      "length": 6000,
+      "diameter": 0.16,
+      "roughness": 4.5e-05,
+      "elevation_change": -65,
+      "minor_k": 4,
+      "ambient_c": 20.0,
+      "heat_transfer_u": 4,
+      "pump_head_m": 0.0,
+      "pump_efficiency": 0.75,
+      "name": "Valley section"
+    },
+    {
+      "length": 5000,
+      "diameter": 0.15,
+      "roughness": 4.5e-05,
+      "elevation_change": 10,
+      "minor_k": 3,
+      "ambient_c": 20.0,
+      "heat_transfer_u": 3,
+      "pump_head_m": 0.0,
+      "pump_efficiency": 0.75,
+      "name": "Separator section"
+    }
+  ],
+  "inlet_temperature_c": 40.0,
+  "friction_method": "swamee-jain",
+  "thermal": true,
+  "pump_efficiency": 0.75,
+  "motor_efficiency": 0.95,
+  "min_pressure_pa": 0.0,
+  "max_pressure_pa": 6000000.0,
+  "max_velocity": 3.0,
+  "gravity": 9.81,
+  "steps_per_segment": 20
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Local hydraulic simulation, pipeline design and optimization toolkit.">
+  <title>PetroFlow Studio</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark"><span></span><i></i><b></b></div><div>PetroFlow<span>STUDIO</span></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav id="nav" aria-label="Study sections">
+      <button data-tab="overview" class="selected"><span class="navicon">▦</span> Overview</button>
+      <button data-tab="route"><span class="navicon">⌁</span> Route &amp; thermal</button>
+      <button data-tab="pump"><span class="navicon">◉</span> Pumps</button>
+      <button data-tab="economics"><span class="navicon">▤</span> Design economics</button>
+      <button data-tab="multi"><span class="navicon">◈</span> Multiphase &amp; PVT</button>
+      <button data-tab="validation"><span class="navicon">✓</span> Validation &amp; export</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <label for="units">DISPLAY UNITS</label>
+      <select id="units"><option value="si">SI / metric</option><option value="field">Oilfield / US</option></select>
+      <div class="local"><span></span> Local simulation</div>
+      <small>v4.1 · Educational screening only</small>
+    </div>
+  </aside>
+  <main>
+    <header class="topbar"><div><div class="breadcrumb">Workspace / <span id="crumb">Overview</span></div><h1 id="page-title">Pipeline study</h1></div>
+      <div class="header-actions"><button class="secondary" id="import-button">Import study</button><input id="import-file" type="file" accept=".json,application/json" hidden><button class="primary" id="run">Run study <span>▶</span></button></div>
+    </header>
+    <div id="status" role="status" class="status">Loading model…</div>
+    <section id="content" aria-live="polite"></section>
+    <footer>PetroFlow Studio · Developed from the original pipeline-pressure-drop calculator · Numerical screening, not certified design.</footer>
+  </main>
+</body>
+</html>

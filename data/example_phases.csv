@@ -1,0 +1,4 @@
+fraction,density,viscosity,name
+0.75,850,0.01,oil
+0.15,1000,0.001,water
+0.1,15,1.5e-05,gas

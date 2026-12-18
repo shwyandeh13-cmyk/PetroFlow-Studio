@@ -1,0 +1,3030 @@
+{
+  "case": {
+    "flow": 0.02,
+    "inlet_pa": 2500000.0,
+    "required_pa": 1000000.0,
+    "fluid": {
+      "density": 850.0,
+      "viscosity": 0.01,
+      "reference_temperature_c": 40.0,
+      "viscosity_beta": 0.035,
+      "heat_capacity": 2000.0,
+      "phase_limit_abs_pa": 101325.0,
+      "name": "Crude oil"
+    },
+    "segments": [
+      {
+        "length": 4000,
+        "diameter": 0.15,
+        "roughness": 4.5e-05,
+        "elevation_change": 85,
+        "minor_k": 3,
+        "ambient_c": 20.0,
+        "heat_transfer_u": 3,
+        "pump_head_m": 0.0,
+        "pump_efficiency": 0.75,
+        "name": "Rising section"
+      },
+      {
+        "length": 6000,
+        "diameter": 0.16,
+        "roughness": 4.5e-05,
+        "elevation_change": -65,
+        "minor_k": 4,
+        "ambient_c": 20.0,
+        "heat_transfer_u": 4,
+        "pump_head_m": 0.0,
+        "pump_efficiency": 0.75,
+        "name": "Valley section"
+      },
+      {
+        "length": 5000,
+        "diameter": 0.15,
+        "roughness": 4.5e-05,
+        "elevation_change": 10,
+        "minor_k": 3,
+        "ambient_c": 20.0,
+        "heat_transfer_u": 3,
+        "pump_head_m": 0.0,
+        "pump_efficiency": 0.75,
+        "name": "Separator section"
+      }
+    ],
+    "inlet_temperature_c": 40.0,
+    "friction_method": "swamee-jain",
+    "thermal": true,
+    "pump_efficiency": 0.75,
+    "motor_efficiency": 0.95,
+    "min_pressure_pa": 0.0,
+    "max_pressure_pa": 6000000.0,
+    "max_velocity": 3.0,
+    "gravity": 9.81,
+    "steps_per_segment": 20
+  },
+  "hydraulics": {
+    "flow": 0.02,
+    "outlet_pa": 774003.2320966212,
+    "min_pa": 774003.2320966212,
+    "max_pa": 2500000.0,
+    "min_distance_m": 15000.0,
+    "friction_pa": 1470893.3831908517,
+    "minor_pa": 4948.38471252672,
+    "elevation_pa": 250155.0,
+    "kinetic_pa": 0.0,
+    "installed_boost_pa": 0.0,
+    "installed_shaft_kw": 0.0,
+    "required_boost_pa": 225996.76790337882,
+    "minimum_inlet_pa": 2725996.7679033787,
+    "required_head_m": 27.102808407193,
+    "required_hydraulic_kw": 4.519935358067576,
+    "required_shaft_kw": 6.026580477423434,
+    "required_electric_kw": 6.343768923603615,
+    "meets_outlet": false,
+    "screening_pass": false,
+    "inlet_boost_feasible": true,
+    "warnings": [
+      "Separator outlet target not met."
+    ],
+    "profile": [
+      {
+        "distance_m": 0.0,
+        "elevation_m": 0.0,
+        "pressure_pa": 2500000.0,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 14430.048173665176,
+        "friction_factor": 0.028693917327466973,
+        "segment": "Rising section",
+        "event": "inlet"
+      },
+      {
+        "distance_m": 200.0,
+        "elevation_m": 4.25,
+        "pressure_pa": 2443719.2198326406,
+        "temperature_c": 39.834370031245186,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 14388.196180600806,
+        "friction_factor": 0.02871440131400117,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 400.0,
+        "elevation_m": 8.5,
+        "pressure_pa": 2387408.832483932,
+        "temperature_c": 39.67011172681786,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 14305.372498143437,
+        "friction_factor": 0.028755191360914527,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 600.0,
+        "elevation_m": 12.75,
+        "pressure_pa": 2331069.009816395,
+        "temperature_c": 39.507213727282036,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 14223.70558444906,
+        "friction_factor": 0.028795744631478073,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 800.0,
+        "elevation_m": 17.0,
+        "pressure_pa": 2274699.923284812,
+        "temperature_c": 39.345664767274876,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 14143.175449275846,
+        "friction_factor": 0.028836061687439116,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 1000.0,
+        "elevation_m": 21.25,
+        "pressure_pa": 2218301.743926859,
+        "temperature_c": 39.18545367472764,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 14063.762519448868,
+        "friction_factor": 0.028876143103445315,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 1200.0,
+        "elevation_m": 25.5,
+        "pressure_pa": 2161874.642353957,
+        "temperature_c": 39.02656937009304,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 13985.447628731295,
+        "friction_factor": 0.028915989466754385,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 1400.0,
+        "elevation_m": 29.75,
+        "pressure_pa": 2105418.788742324,
+        "temperature_c": 38.86900086557905,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 13908.212007973789,
+        "friction_factor": 0.028955601376947398,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 1600.0,
+        "elevation_m": 34.0,
+        "pressure_pa": 2048934.3528242367,
+        "temperature_c": 38.712737264389034,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 13832.03727553369,
+        "friction_factor": 0.028994979445645736,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 1800.0,
+        "elevation_m": 38.25,
+        "pressure_pa": 1992421.5038794947,
+        "temperature_c": 38.557767759968144,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 13756.905427955782,
+        "friction_factor": 0.029034124296231607,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 2000.0,
+        "elevation_m": 42.5,
+        "pressure_pa": 1935880.410727083,
+        "temperature_c": 38.40408163525601,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 13682.798830906648,
+        "friction_factor": 0.029073036563572144,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 2200.0,
+        "elevation_m": 46.75,
+        "pressure_pa": 1879311.241717034,
+        "temperature_c": 38.25166826194559,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 13609.700210355104,
+        "friction_factor": 0.029111716893746982,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 2400.0,
+        "elevation_m": 51.0,
+        "pressure_pa": 1822714.1647224845,
+        "temperature_c": 38.10051709974813,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 13537.592643991089,
+        "friction_factor": 0.029150165943779373,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 2600.0,
+        "elevation_m": 55.25,
+        "pressure_pa": 1766089.3471319247,
+        "temperature_c": 37.95061769566427,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 13466.45955287608,
+        "friction_factor": 0.029188384381370763,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 2800.0,
+        "elevation_m": 59.5,
+        "pressure_pa": 1709436.9558416372,
+        "temperature_c": 37.801959683261146,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 13396.284693317875,
+        "friction_factor": 0.029226372884638842,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 3000.0,
+        "elevation_m": 63.75,
+        "pressure_pa": 1652757.1572483252,
+        "temperature_c": 37.654532781955496,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 13327.052148963243,
+        "friction_factor": 0.029264132141858953,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 3200.0,
+        "elevation_m": 68.0,
+        "pressure_pa": 1596050.1172419235,
+        "temperature_c": 37.50832679630269,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 13258.74632310182,
+        "friction_factor": 0.02930166285120897,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 3400.0,
+        "elevation_m": 72.25,
+        "pressure_pa": 1539316.0011985947,
+        "temperature_c": 37.363331615291656,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 13191.351931175017,
+        "friction_factor": 0.029338965720517494,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 3600.0,
+        "elevation_m": 76.5,
+        "pressure_pa": 1482554.9739739043,
+        "temperature_c": 37.219537211645644,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 13124.853993483928,
+        "friction_factor": 0.029376041467015397,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 3800.0,
+        "elevation_m": 80.75,
+        "pressure_pa": 1425767.1998961736,
+        "temperature_c": 37.07693364112878,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 13059.237828090263,
+        "friction_factor": 0.029412890817090736,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 4000.0,
+        "elevation_m": 85.0,
+        "pressure_pa": 1368952.842760009,
+        "temperature_c": 36.935511041858376,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 12994.48904390475,
+        "friction_factor": 0.029449514506046815,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 4000.0,
+        "elevation_m": 85.0,
+        "pressure_pa": 1367319.6953851518,
+        "temperature_c": 36.935511041858376,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 12994.48904390475,
+        "friction_factor": 0.029449514506046815,
+        "segment": "Rising section",
+        "event": "fittings / exit"
+      },
+      {
+        "distance_m": 4000.0,
+        "elevation_m": 85.0,
+        "pressure_pa": 1367443.5553527344,
+        "temperature_c": 36.935511041858376,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 12152.283281642707,
+        "friction_factor": 0.029915692417173928,
+        "segment": "Valley section",
+        "event": "diameter change"
+      },
+      {
+        "distance_m": 4300.0,
+        "elevation_m": 81.75,
+        "pressure_pa": 1370924.3136588514,
+        "temperature_c": 36.63771163443835,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 12088.83710065123,
+        "friction_factor": 0.02995558108915961,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 4600.0,
+        "elevation_m": 78.5,
+        "pressure_pa": 1374342.7894053252,
+        "temperature_c": 36.34514882642418,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 11964.591036502949,
+        "friction_factor": 0.030034571787344467,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 4900.0,
+        "elevation_m": 75.25,
+        "pressure_pa": 1377699.8044835187,
+        "temperature_c": 36.05773053578799,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 11843.773315361264,
+        "friction_factor": 0.03011252011069807,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 5200.0,
+        "elevation_m": 72.0,
+        "pressure_pa": 1380996.1745393502,
+        "temperature_c": 35.77536629970153,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 11726.268181053641,
+        "friction_factor": 0.03018943398009019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 5500.0,
+        "elevation_m": 68.75,
+        "pressure_pa": 1384232.7088563547,
+        "temperature_c": 35.49796724606368,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 11611.964589910882,
+        "friction_factor": 0.0302653214646996,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 5800.0,
+        "elevation_m": 65.5,
+        "pressure_pa": 1387410.210246187,
+        "temperature_c": 35.225446065528565,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 11500.755987109074,
+        "friction_factor": 0.0303401907725755,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 6100.0,
+        "elevation_m": 62.25,
+        "pressure_pa": 1390529.4749463466,
+        "temperature_c": 34.95771698402561,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 11392.54009502558,
+        "friction_factor": 0.030414050241479192,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 6400.0,
+        "elevation_m": 59.0,
+        "pressure_pa": 1393591.2925249066,
+        "temperature_c": 34.694695735762735,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 11287.218712893344,
+        "friction_factor": 0.030486908330001134,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 6700.0,
+        "elevation_m": 55.75,
+        "pressure_pa": 1396596.4457920326,
+        "temperature_c": 34.43629953670434,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 11184.697527084287,
+        "friction_factor": 0.030558773608948632,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 7000.0,
+        "elevation_m": 52.5,
+        "pressure_pa": 1399545.710718084,
+        "temperature_c": 34.1824470585156,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 11084.885931396078,
+        "friction_factor": 0.03062965475299908,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 7300.0,
+        "elevation_m": 49.25,
+        "pressure_pa": 1402439.8563580883,
+        "temperature_c": 33.933058402964974,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 10987.696856756787,
+        "friction_factor": 0.03069956053261413,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 7600.0,
+        "elevation_m": 46.0,
+        "pressure_pa": 1405279.6447823932,
+        "temperature_c": 33.68805507677682,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 10893.046609799403,
+        "friction_factor": 0.03076849980620976,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 7900.0,
+        "elevation_m": 42.75,
+        "pressure_pa": 1408065.8310132907,
+        "temperature_c": 33.44735996692618,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 10800.854719793233,
+        "friction_factor": 0.030836481512577483,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 8200.0,
+        "elevation_m": 39.5,
+        "pressure_pa": 1410799.1629674244,
+        "temperature_c": 33.21089731636805,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 10711.043793451514,
+        "friction_factor": 0.030903514663551804,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 8500.0,
+        "elevation_m": 36.25,
+        "pressure_pa": 1413480.3814037878,
+        "temperature_c": 32.97859270019335,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 10623.539377165038,
+        "friction_factor": 0.03096960833691914,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 8800.0,
+        "elevation_m": 33.0,
+        "pressure_pa": 1416110.2198771273,
+        "temperature_c": 32.750373002204284,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 10538.269826239548,
+        "friction_factor": 0.031034771669563328,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 9100.0,
+        "elevation_m": 29.75,
+        "pressure_pa": 1418689.404696567,
+        "temperature_c": 32.526166391901484,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 10455.166180741211,
+        "friction_factor": 0.03109901385084295,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 9400.0,
+        "elevation_m": 26.5,
+        "pressure_pa": 1421218.654889276,
+        "temperature_c": 32.30590230187592,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 10374.162047578744,
+        "friction_factor": 0.031162344116195707,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 9700.0,
+        "elevation_m": 23.25,
+        "pressure_pa": 1423698.6821690039,
+        "temperature_c": 32.08951140559829,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 10295.193488473853,
+        "friction_factor": 0.031224771740965038,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 10000.0,
+        "elevation_m": 20.0,
+        "pressure_pa": 1426130.1909093112,
+        "temperature_c": 31.876925595599033,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 10218.198913492728,
+        "friction_factor": 0.03128630603444421,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 10000.0,
+        "elevation_m": 20.0,
+        "pressure_pa": 1424448.100946499,
+        "temperature_c": 31.876925595599033,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 10218.198913492728,
+        "friction_factor": 0.03128630603444421,
+        "segment": "Valley section",
+        "event": "fittings / exit"
+      },
+      {
+        "distance_m": 10000.0,
+        "elevation_m": 20.0,
+        "pressure_pa": 1424324.2409789164,
+        "temperature_c": 31.876925595599033,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10859.118122995656,
+        "friction_factor": 0.030827013321384246,
+        "segment": "Separator section",
+        "event": "diameter change"
+      },
+      {
+        "distance_m": 10250.0,
+        "elevation_m": 20.5,
+        "pressure_pa": 1392169.9076537353,
+        "temperature_c": 31.754104708757623,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10835.742449587806,
+        "friction_factor": 0.030844215752255266,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 10500.0,
+        "elevation_m": 21.0,
+        "pressure_pa": 1359984.5571396558,
+        "temperature_c": 31.632553929245177,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10789.502918711562,
+        "friction_factor": 0.030878401852589242,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 10750.0,
+        "elevation_m": 21.5,
+        "pressure_pa": 1327768.4526994918,
+        "temperature_c": 31.512260122710778,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10743.93582837658,
+        "friction_factor": 0.0309122977935219,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 11000.0,
+        "elevation_m": 22.0,
+        "pressure_pa": 1295521.8559369596,
+        "temperature_c": 31.39321029062761,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10699.029423972326,
+        "friction_factor": 0.03094590540365392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 11250.0,
+        "elevation_m": 22.5,
+        "pressure_pa": 1263245.026795273,
+        "temperature_c": 31.27539156888837,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10654.772199169467,
+        "friction_factor": 0.030979226513136057,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 11500.0,
+        "elevation_m": 23.0,
+        "pressure_pa": 1230938.2235560436,
+        "temperature_c": 31.158791226415218,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10611.152889740464,
+        "friction_factor": 0.03101226295332974,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 11750.0,
+        "elevation_m": 23.5,
+        "pressure_pa": 1198601.7028384842,
+        "temperature_c": 31.0433966637841,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10568.160467555881,
+        "friction_factor": 0.03104501655647522,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 12000.0,
+        "elevation_m": 24.0,
+        "pressure_pa": 1166235.719598905,
+        "temperature_c": 30.929195411863315,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10525.784134750882,
+        "friction_factor": 0.03107748915536743,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 12250.0,
+        "elevation_m": 24.5,
+        "pressure_pa": 1133840.527130498,
+        "temperature_c": 30.81617513046612,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10484.013318056472,
+        "friction_factor": 0.031109682583039307,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 12500.0,
+        "elevation_m": 25.0,
+        "pressure_pa": 1101416.3770634017,
+        "temperature_c": 30.704323607017315,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10442.83766329032,
+        "friction_factor": 0.031141598672452458,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 12750.0,
+        "elevation_m": 25.5,
+        "pressure_pa": 1068963.5193650397,
+        "temperature_c": 30.593628755233578,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10402.247030002143,
+        "friction_factor": 0.031173239256195185,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 13000.0,
+        "elevation_m": 26.0,
+        "pressure_pa": 1036482.2023407267,
+        "temperature_c": 30.484078613817474,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10362.23148626878,
+        "friction_factor": 0.03120460616618758,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 13250.0,
+        "elevation_m": 26.5,
+        "pressure_pa": 1003972.6726345367,
+        "temperature_c": 30.37566134516495,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10322.7813036343,
+        "friction_factor": 0.031235701233393726,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 13500.0,
+        "elevation_m": 27.0,
+        "pressure_pa": 971435.1752304244,
+        "temperature_c": 30.26836523408621,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10283.88695219063,
+        "friction_factor": 0.03126652628754093,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 13750.0,
+        "elevation_m": 27.5,
+        "pressure_pa": 938869.953453596,
+        "temperature_c": 30.162178686539825,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10245.539095794324,
+        "friction_factor": 0.03129708315684561,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 14000.0,
+        "elevation_m": 28.0,
+        "pressure_pa": 906277.248972123,
+        "temperature_c": 30.0570902283799,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10207.728587415273,
+        "friction_factor": 0.031327373667746135,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 14250.0,
+        "elevation_m": 28.5,
+        "pressure_pa": 873657.3017987915,
+        "temperature_c": 29.953088504116224,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10170.446464613276,
+        "friction_factor": 0.031357399644642195,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 14500.0,
+        "elevation_m": 29.0,
+        "pressure_pa": 841010.3502931825,
+        "temperature_c": 29.850162275687246,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10133.683945138546,
+        "friction_factor": 0.03138716290964076,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 14750.0,
+        "elevation_m": 29.5,
+        "pressure_pa": 808336.6311639767,
+        "temperature_c": 29.748300421245723,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10097.432422652353,
+        "friction_factor": 0.031416665282308416,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 15000.0,
+        "elevation_m": 30.0,
+        "pressure_pa": 775636.3794714784,
+        "temperature_c": 29.64749193395693,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10061.683462564144,
+        "friction_factor": 0.03144590857943013,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 15000.0,
+        "elevation_m": 30.0,
+        "pressure_pa": 774003.2320966212,
+        "temperature_c": 29.64749193395693,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 10061.683462564144,
+        "friction_factor": 0.03144590857943013,
+        "segment": "Separator section",
+        "event": "fittings / exit"
+      }
+    ],
+    "segments": [
+      {
+        "name": "Rising section",
+        "start_m": 0.0,
+        "end_m": 4000.0,
+        "inlet_pa": 2500000.0,
+        "outlet_pa": 1367319.6953851518,
+        "friction_pa": 422274.6572399905,
+        "minor_pa": 1633.1473748572366,
+        "elevation_pa": 708772.5,
+        "kinetic_pa": 0.0,
+        "pump_added_pa": 0.0,
+        "shaft_kw": 0.0,
+        "velocity_m_s": 1.1317684842090334,
+        "outlet_temperature_c": 36.935511041858376
+      },
+      {
+        "name": "Valley section",
+        "start_m": 4000.0,
+        "end_m": 10000.0,
+        "inlet_pa": 1367319.6953851518,
+        "outlet_pa": 1424448.100946499,
+        "friction_pa": 483315.8644434236,
+        "minor_pa": 1682.0899628122477,
+        "elevation_pa": -542002.5,
+        "kinetic_pa": -123.85996758268367,
+        "pump_added_pa": 0.0,
+        "shaft_kw": 0.0,
+        "velocity_m_s": 0.9947183943243457,
+        "outlet_temperature_c": 31.876925595599033
+      },
+      {
+        "name": "Separator section",
+        "start_m": 10000.0,
+        "end_m": 15000.0,
+        "inlet_pa": 1424448.100946499,
+        "outlet_pa": 774003.2320966212,
+        "friction_pa": 565302.8615074378,
+        "minor_pa": 1633.1473748572366,
+        "elevation_pa": 83385.0,
+        "kinetic_pa": 123.85996758268367,
+        "pump_added_pa": 0.0,
+        "shaft_kw": 0.0,
+        "velocity_m_s": 1.1317684842090334,
+        "outlet_temperature_c": 29.64749193395693
+      }
+    ]
+  },
+  "sensitivity": [
+    {
+      "value": 0.0,
+      "outlet_pa": 2249845.0,
+      "minimum_pa": 1791227.5,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.0
+    },
+    {
+      "value": 0.001,
+      "outlet_pa": 2228869.841408868,
+      "minimum_pa": 1785849.4574686165,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.056588424210451675
+    },
+    {
+      "value": 0.002,
+      "outlet_pa": 2209784.0416194936,
+      "minimum_pa": 1781877.1312716305,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.11317684842090335
+    },
+    {
+      "value": 0.003,
+      "outlet_pa": 2192191.391665401,
+      "minimum_pa": 1778337.4748240968,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.16976527263135502
+    },
+    {
+      "value": 0.004,
+      "outlet_pa": 2174961.9634746048,
+      "minimum_pa": 1773985.9018743632,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.2263536968418067
+    },
+    {
+      "value": 0.005,
+      "outlet_pa": 2151813.696741382,
+      "minimum_pa": 1762742.7461593437,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.28294212105225836
+    },
+    {
+      "value": 0.006,
+      "outlet_pa": 2114715.9620584096,
+      "minimum_pa": 1742573.0944300732,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.33953054526271004
+    },
+    {
+      "value": 0.007000000000000001,
+      "outlet_pa": 2050757.3638125276,
+      "minimum_pa": 1720492.2965315513,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.3961189694731618
+    },
+    {
+      "value": 0.008,
+      "outlet_pa": 1969347.1584281267,
+      "minimum_pa": 1702571.2471549253,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.4527073936836134
+    },
+    {
+      "value": 0.009,
+      "outlet_pa": 1870570.5488849785,
+      "minimum_pa": 1683213.1878364964,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.5092958178940651
+    },
+    {
+      "value": 0.01,
+      "outlet_pa": 1787186.0551464001,
+      "minimum_pa": 1662212.6527295292,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.5658842421045167
+    },
+    {
+      "value": 0.011,
+      "outlet_pa": 1708492.0678936727,
+      "minimum_pa": 1639601.2117410817,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.6224726663149683
+    },
+    {
+      "value": 0.012,
+      "outlet_pa": 1624604.5564131702,
+      "minimum_pa": 1615406.4653581409,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.6790610905254201
+    },
+    {
+      "value": 0.013000000000000001,
+      "outlet_pa": 1535597.3804355867,
+      "minimum_pa": 1535597.3804355867,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.7356495147358718
+    },
+    {
+      "value": 0.014000000000000002,
+      "outlet_pa": 1441536.2137821557,
+      "minimum_pa": 1441536.2137821557,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.7922379389463235
+    },
+    {
+      "value": 0.015,
+      "outlet_pa": 1342480.1185822973,
+      "minimum_pa": 1342480.1185822973,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.8488263631567751
+    },
+    {
+      "value": 0.016,
+      "outlet_pa": 1238482.68881539,
+      "minimum_pa": 1238482.68881539,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.9054147873672268
+    },
+    {
+      "value": 0.017,
+      "outlet_pa": 1129592.9098024056,
+      "minimum_pa": 1129592.9098024056,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 0.9620032115776785
+    },
+    {
+      "value": 0.018,
+      "outlet_pa": 1015855.8230132684,
+      "minimum_pa": 1015855.8230132684,
+      "boost_pa": 0.0,
+      "electric_kw": 0.0,
+      "screening_pass": true,
+      "velocity_max": 1.0185916357881302
+    },
+    {
+      "value": 0.019,
+      "outlet_pa": 897313.0527856577,
+      "minimum_pa": 897313.0527856577,
+      "boost_pa": 102686.9472143423,
+      "electric_kw": 2.7383185923824613,
+      "screening_pass": false,
+      "velocity_max": 1.075180059998582
+    },
+    {
+      "value": 0.02,
+      "outlet_pa": 774003.2320966212,
+      "minimum_pa": 774003.2320966212,
+      "boost_pa": 225996.76790337882,
+      "electric_kw": 6.343768923603615,
+      "screening_pass": false,
+      "velocity_max": 1.1317684842090334
+    },
+    {
+      "value": 0.020999999999999998,
+      "outlet_pa": 645962.352570235,
+      "minimum_pa": 645962.352570235,
+      "boost_pa": 354037.64742976497,
+      "electric_kw": 10.434793818982545,
+      "screening_pass": false,
+      "velocity_max": 1.1883569084194852
+    },
+    {
+      "value": 0.022,
+      "outlet_pa": 513224.05631006917,
+      "minimum_pa": 513224.05631006917,
+      "boost_pa": 486775.94368993083,
+      "electric_kw": 15.030274752531199,
+      "screening_pass": false,
+      "velocity_max": 1.2449453326299367
+    },
+    {
+      "value": 0.023,
+      "outlet_pa": 375819.88217259425,
+      "minimum_pa": 375819.88217259425,
+      "boost_pa": 624180.1178274057,
+      "electric_kw": 20.148972224603973,
+      "screening_pass": false,
+      "velocity_max": 1.3015337568403884
+    },
+    {
+      "value": 0.024,
+      "outlet_pa": 233779.4757488642,
+      "minimum_pa": 233779.4757488642,
+      "boost_pa": 766220.5242511358,
+      "electric_kw": 25.809533448459305,
+      "screening_pass": false,
+      "velocity_max": 1.3581221810508401
+    },
+    {
+      "value": 0.025,
+      "outlet_pa": 87130.77000718522,
+      "minimum_pa": 87130.77000718522,
+      "boost_pa": 912869.2299928148,
+      "electric_kw": 32.03049929799351,
+      "screening_pass": false,
+      "velocity_max": 1.4147106052612919
+    },
+    {
+      "value": 0.026000000000000002,
+      "outlet_pa": -64099.858088443536,
+      "minimum_pa": -64099.858088443536,
+      "boost_pa": 1064099.8580884435,
+      "electric_kw": 38.83031061094671,
+      "screening_pass": false,
+      "velocity_max": 1.4712990294717436
+    },
+    {
+      "value": 0.027000000000000003,
+      "outlet_pa": -219887.4508535876,
+      "minimum_pa": -219887.4508535876,
+      "boost_pa": 1219887.4508535876,
+      "electric_kw": 46.22731392708332,
+      "screening_pass": false,
+      "velocity_max": 1.5278874536821954
+    },
+    {
+      "value": 0.028000000000000004,
+      "outlet_pa": -380208.34979490313,
+      "minimum_pa": -380208.34979490313,
+      "boost_pa": 1380208.349794903,
+      "electric_kw": 54.23976672878217,
+      "screening_pass": false,
+      "velocity_max": 1.584475877892647
+    },
+    {
+      "value": 0.028999999999999998,
+      "outlet_pa": -545040.0895554748,
+      "minimum_pa": -545040.0895554748,
+      "boost_pa": 1545040.089555475,
+      "electric_kw": 62.885842241556176,
+      "screening_pass": false,
+      "velocity_max": 1.6410643021030984
+    },
+    {
+      "value": 0.03,
+      "outlet_pa": -714361.3037906303,
+      "minimum_pa": -714361.3037906303,
+      "boost_pa": 1714361.3037906303,
+      "electric_kw": 72.18363384381601,
+      "screening_pass": false,
+      "velocity_max": 1.6976527263135501
+    },
+    {
+      "value": 0.031,
+      "outlet_pa": -888151.6412568277,
+      "minimum_pa": -888151.6412568277,
+      "boost_pa": 1888151.6412568279,
+      "electric_kw": 82.15115912836725,
+      "screening_pass": false,
+      "velocity_max": 1.7542411505240019
+    },
+    {
+      "value": 0.032,
+      "outlet_pa": -1066391.6906982993,
+      "minimum_pa": -1066391.6906982993,
+      "boost_pa": 2066391.6906982993,
+      "electric_kw": 92.80636365241484,
+      "screening_pass": false,
+      "velocity_max": 1.8108295747344536
+    },
+    {
+      "value": 0.033,
+      "outlet_pa": -1249062.913355378,
+      "minimum_pa": -1249062.913355378,
+      "boost_pa": 2249062.913355378,
+      "electric_kw": 104.16712440803856,
+      "screening_pass": false,
+      "velocity_max": 1.8674179989449053
+    },
+    {
+      "value": 0.034,
+      "outlet_pa": -1436147.5821099572,
+      "minimum_pa": -1436147.5821099572,
+      "boost_pa": 2436147.582109957,
+      "electric_kw": 116.25125304103658,
+      "screening_pass": false,
+      "velocity_max": 1.924006423155357
+    },
+    {
+      "value": 0.035,
+      "outlet_pa": -1627628.7264381628,
+      "minimum_pa": -1627628.7264381628,
+      "boost_pa": 2627628.726438163,
+      "electric_kw": 129.07649884257646,
+      "screening_pass": false,
+      "velocity_max": 1.9805948473658088
+    },
+    {
+      "value": 0.036,
+      "outlet_pa": -1823490.0824664095,
+      "minimum_pa": -1823490.0824664095,
+      "boost_pa": 2823490.0824664095,
+      "electric_kw": 142.66055153514492,
+      "screening_pass": false,
+      "velocity_max": 2.0371832715762603
+    },
+    {
+      "value": 0.037,
+      "outlet_pa": -2023716.0475304537,
+      "minimum_pa": -2023716.0475304537,
+      "boost_pa": 3023716.0475304537,
+      "electric_kw": 157.02104387175692,
+      "screening_pass": false,
+      "velocity_max": 2.093771695786712
+    },
+    {
+      "value": 0.038,
+      "outlet_pa": -2228291.6387226447,
+      "minimum_pa": -2228291.6387226447,
+      "boost_pa": 3228291.6387226447,
+      "electric_kw": 172.1755540652077,
+      "screening_pass": false,
+      "velocity_max": 2.150360119997164
+    },
+    {
+      "value": 0.039,
+      "outlet_pa": -2437202.454983888,
+      "minimum_pa": -2437202.454983888,
+      "boost_pa": 3437202.454983888,
+      "electric_kw": 188.141608062276,
+      "screening_pass": false,
+      "velocity_max": 2.206948544207615
+    },
+    {
+      "value": 0.04,
+      "outlet_pa": -2650434.642356408,
+      "minimum_pa": -2650434.642356408,
+      "boost_pa": 3650434.642356408,
+      "electric_kw": 204.93668167614922,
+      "screening_pass": false,
+      "velocity_max": 2.263536968418067
+    }
+  ],
+  "sensitivity_parameter": "flow",
+  "unboosted_outlet_flow_limit": null,
+  "unboosted_uniform_diameter_limit": null,
+  "boosters": [
+    {
+      "segment": "Rising section",
+      "distance_m": 0.0,
+      "boost_pa": 225996.76790337882,
+      "head_m": 27.102808407193,
+      "electric_kw": 6.343768923603615,
+      "suction_pa": 2500000.0,
+      "outlet_pa": 1000000.0000000003,
+      "min_pa": 1000000.0000000003,
+      "max_pa": 2725996.7679033787,
+      "feasible": true,
+      "warnings": []
+    },
+    {
+      "segment": "Valley section",
+      "distance_m": 4000.0,
+      "boost_pa": 225996.76790337882,
+      "head_m": 27.102808407193,
+      "electric_kw": 6.343768923603615,
+      "suction_pa": 1367443.5553527344,
+      "outlet_pa": 999999.9999999999,
+      "min_pa": 999999.9999999999,
+      "max_pa": 2500000.0,
+      "feasible": true,
+      "warnings": []
+    },
+    {
+      "segment": "Separator section",
+      "distance_m": 10000.0,
+      "boost_pa": 225996.76790337882,
+      "head_m": 27.102808407193,
+      "electric_kw": 6.343768923603615,
+      "suction_pa": 1424324.2409789164,
+      "outlet_pa": 1000000.0000000003,
+      "min_pa": 1000000.0000000003,
+      "max_pa": 2500000.0,
+      "feasible": true,
+      "warnings": []
+    }
+  ],
+  "pump": {
+    "name": "Illustrative centrifugal curve (not vendor data)",
+    "series": 1,
+    "parallel": 1,
+    "points": [
+      {
+        "flow": 0.02114837029874325,
+        "head_m": 44.784563163518904,
+        "efficiency": 0.7785162970125675,
+        "npshr_m": 3.38373924779892,
+        "npsha_m": 299.8871130886537,
+        "npsh_margin_m": 296.50337384085475,
+        "npsh_screen_pass": true,
+        "shaft_kw": 10.14437916298831,
+        "electric_kw": 10.678293855777168,
+        "outlet_pa": 1000000.0013349848,
+        "pressure_screen_pass": true,
+        "stable_intersection": true
+      }
+    ],
+    "curves": [
+      {
+        "flow": 0.004,
+        "pump_head": 68.0,
+        "system_head": -140.90807261193316
+      },
+      {
+        "flow": 0.0041625,
+        "pump_head": 67.89166666666667,
+        "system_head": -140.53155813390416
+      },
+      {
+        "flow": 0.004325,
+        "pump_head": 67.78333333333333,
+        "system_head": -140.13088643401656
+      },
+      {
+        "flow": 0.0044875,
+        "pump_head": 67.675,
+        "system_head": -139.69934267832025
+      },
+      {
+        "flow": 0.00465,
+        "pump_head": 67.56666666666666,
+        "system_head": -139.23168736373836
+      },
+      {
+        "flow": 0.0048125,
+        "pump_head": 67.45833333333333,
+        "system_head": -138.73841957129244
+      },
+      {
+        "flow": 0.004975,
+        "pump_head": 67.35,
+        "system_head": -138.21604541121422
+      },
+      {
+        "flow": 0.0051375,
+        "pump_head": 67.24166666666666,
+        "system_head": -137.65384605152664
+      },
+      {
+        "flow": 0.0053,
+        "pump_head": 67.13333333333334,
+        "system_head": -137.04583717082804
+      },
+      {
+        "flow": 0.0054625,
+        "pump_head": 67.025,
+        "system_head": -136.38581499131058
+      },
+      {
+        "flow": 0.005625,
+        "pump_head": 66.91666666666667,
+        "system_head": -135.66835344428156
+      },
+      {
+        "flow": 0.0057875,
+        "pump_head": 66.80833333333334,
+        "system_head": -134.89476653568232
+      },
+      {
+        "flow": 0.00595,
+        "pump_head": 66.7,
+        "system_head": -133.99545199555308
+      },
+      {
+        "flow": 0.0061125,
+        "pump_head": 66.59166666666667,
+        "system_head": -132.92601055135182
+      },
+      {
+        "flow": 0.006275,
+        "pump_head": 66.48333333333333,
+        "system_head": -131.77878808760073
+      },
+      {
+        "flow": 0.0064375,
+        "pump_head": 66.375,
+        "system_head": -130.57438407512257
+      },
+      {
+        "flow": 0.0066,
+        "pump_head": 66.26666666666667,
+        "system_head": -129.31571400699298
+      },
+      {
+        "flow": 0.0067625,
+        "pump_head": 66.15833333333333,
+        "system_head": -128.0066727732691
+      },
+      {
+        "flow": 0.006925,
+        "pump_head": 66.05,
+        "system_head": -126.65231471224112
+      },
+      {
+        "flow": 0.0070875,
+        "pump_head": 65.94166666666666,
+        "system_head": -125.25566421672127
+      },
+      {
+        "flow": 0.00725,
+        "pump_head": 65.83333333333333,
+        "system_head": -123.82104600716283
+      },
+      {
+        "flow": 0.0074125,
+        "pump_head": 65.725,
+        "system_head": -122.31394553280562
+      },
+      {
+        "flow": 0.007575,
+        "pump_head": 65.61666666666666,
+        "system_head": -120.72395995039619
+      },
+      {
+        "flow": 0.0077375,
+        "pump_head": 65.50833333333334,
+        "system_head": -119.06016026454664
+      },
+      {
+        "flow": 0.0079,
+        "pump_head": 65.4,
+        "system_head": -117.33647407298437
+      },
+      {
+        "flow": 0.0080625,
+        "pump_head": 65.29166666666667,
+        "system_head": -115.56028989958355
+      },
+      {
+        "flow": 0.008225,
+        "pump_head": 65.18333333333334,
+        "system_head": -113.72837434820164
+      },
+      {
+        "flow": 0.008387499999999999,
+        "pump_head": 65.075,
+        "system_head": -111.84962760061902
+      },
+      {
+        "flow": 0.00855,
+        "pump_head": 64.96666666666667,
+        "system_head": -109.92386869133432
+      },
+      {
+        "flow": 0.0087125,
+        "pump_head": 64.85833333333333,
+        "system_head": -107.95839719010442
+      },
+      {
+        "flow": 0.008875,
+        "pump_head": 64.75,
+        "system_head": -105.95905513522223
+      },
+      {
+        "flow": 0.0090375,
+        "pump_head": 64.64166666666667,
+        "system_head": -103.94238754882855
+      },
+      {
+        "flow": 0.0092,
+        "pump_head": 64.53333333333333,
+        "system_head": -102.02306035375831
+      },
+      {
+        "flow": 0.0093625,
+        "pump_head": 64.425,
+        "system_head": -100.2592346421504
+      },
+      {
+        "flow": 0.009525,
+        "pump_head": 64.31666666666666,
+        "system_head": -98.67701379683625
+      },
+      {
+        "flow": 0.0096875,
+        "pump_head": 64.20833333333333,
+        "system_head": -97.22370431335442
+      },
+      {
+        "flow": 0.00985,
+        "pump_head": 64.1,
+        "system_head": -95.76508511283821
+      },
+      {
+        "flow": 0.01,
+        "pump_head": 64.0,
+        "system_head": -94.4037962638844
+      },
+      {
+        "flow": 0.0100125,
+        "pump_head": 63.9825,
+        "system_head": -94.28971232155024
+      },
+      {
+        "flow": 0.010175,
+        "pump_head": 63.755,
+        "system_head": -92.79763284000552
+      },
+      {
+        "flow": 0.0103375,
+        "pump_head": 63.5275,
+        "system_head": -91.28889244175436
+      },
+      {
+        "flow": 0.0105,
+        "pump_head": 63.3,
+        "system_head": -89.7635358256508
+      },
+      {
+        "flow": 0.0106625,
+        "pump_head": 63.0725,
+        "system_head": -88.2216066645359
+      },
+      {
+        "flow": 0.010825,
+        "pump_head": 62.845,
+        "system_head": -86.66314765064548
+      },
+      {
+        "flow": 0.010987499999999999,
+        "pump_head": 62.6175,
+        "system_head": -85.08820053801526
+      },
+      {
+        "flow": 0.01115,
+        "pump_head": 62.39,
+        "system_head": -83.49680618213681
+      },
+      {
+        "flow": 0.0113125,
+        "pump_head": 62.1625,
+        "system_head": -81.8890045770887
+      },
+      {
+        "flow": 0.011474999999999999,
+        "pump_head": 61.935,
+        "system_head": -80.26483489034759
+      },
+      {
+        "flow": 0.0116375,
+        "pump_head": 61.707499999999996,
+        "system_head": -78.62433549546438
+      },
+      {
+        "flow": 0.0118,
+        "pump_head": 61.480000000000004,
+        "system_head": -76.96754400277456
+      },
+      {
+        "flow": 0.011962500000000001,
+        "pump_head": 61.2525,
+        "system_head": -75.29449728829387
+      },
+      {
+        "flow": 0.012125,
+        "pump_head": 61.025,
+        "system_head": -73.60523152093991
+      },
+      {
+        "flow": 0.0122875,
+        "pump_head": 60.7975,
+        "system_head": -71.89978218820438
+      },
+      {
+        "flow": 0.01245,
+        "pump_head": 60.57,
+        "system_head": -70.17818412039081
+      },
+      {
+        "flow": 0.012612499999999999,
+        "pump_head": 60.3425,
+        "system_head": -68.44047151352471
+      },
+      {
+        "flow": 0.012775,
+        "pump_head": 60.115,
+        "system_head": -66.68667795103106
+      },
+      {
+        "flow": 0.0129375,
+        "pump_head": 59.8875,
+        "system_head": -64.91683642426584
+      },
+      {
+        "flow": 0.0131,
+        "pump_head": 59.66,
+        "system_head": -63.130979351981395
+      },
+      {
+        "flow": 0.0132625,
+        "pump_head": 59.4325,
+        "system_head": -61.32913859880291
+      },
+      {
+        "flow": 0.013425,
+        "pump_head": 59.205,
+        "system_head": -59.51134549277787
+      },
+      {
+        "flow": 0.0135875,
+        "pump_head": 58.9775,
+        "system_head": -57.677630842065895
+      },
+      {
+        "flow": 0.013749999999999998,
+        "pump_head": 58.75,
+        "system_head": -55.82802495082089
+      },
+      {
+        "flow": 0.0139125,
+        "pump_head": 58.5225,
+        "system_head": -53.96255763432
+      },
+      {
+        "flow": 0.014074999999999999,
+        "pump_head": 58.295,
+        "system_head": -52.0812582333904
+      },
+      {
+        "flow": 0.0142375,
+        "pump_head": 58.067499999999995,
+        "system_head": -50.18415562817192
+      },
+      {
+        "flow": 0.0144,
+        "pump_head": 57.84,
+        "system_head": -48.27127825126261
+      },
+      {
+        "flow": 0.014562499999999999,
+        "pump_head": 57.6125,
+        "system_head": -46.34265410028151
+      },
+      {
+        "flow": 0.014725,
+        "pump_head": 57.385,
+        "system_head": -44.3983107498858
+      },
+      {
+        "flow": 0.0148875,
+        "pump_head": 57.1575,
+        "system_head": -42.438275363272595
+      },
+      {
+        "flow": 0.015,
+        "pump_head": 57.0,
+        "system_head": -41.072149497187425
+      },
+      {
+        "flow": 0.015050000000000001,
+        "pump_head": 56.91,
+        "system_head": -40.46257470319779
+      },
+      {
+        "flow": 0.015212499999999999,
+        "pump_head": 56.6175,
+        "system_head": -38.471235142538056
+      },
+      {
+        "flow": 0.015375,
+        "pump_head": 56.325,
+        "system_head": -36.46428267442258
+      },
+      {
+        "flow": 0.0155375,
+        "pump_head": 56.0325,
+        "system_head": -34.441742921959175
+      },
+      {
+        "flow": 0.0157,
+        "pump_head": 55.74,
+        "system_head": -32.403641147575655
+      },
+      {
+        "flow": 0.0158625,
+        "pump_head": 55.4475,
+        "system_head": -30.3500022619989
+      },
+      {
+        "flow": 0.016024999999999998,
+        "pump_head": 55.155,
+        "system_head": -28.280850832890263
+      },
+      {
+        "flow": 0.0161875,
+        "pump_head": 54.8625,
+        "system_head": -26.196211093154965
+      },
+      {
+        "flow": 0.01635,
+        "pump_head": 54.57,
+        "system_head": -24.096106948944005
+      },
+      {
+        "flow": 0.0165125,
+        "pump_head": 54.2775,
+        "system_head": -21.980561987362076
+      },
+      {
+        "flow": 0.016675000000000002,
+        "pump_head": 53.98499999999999,
+        "system_head": -19.849599483898622
+      },
+      {
+        "flow": 0.0168375,
+        "pump_head": 53.6925,
+        "system_head": -17.703242409594424
+      },
+      {
+        "flow": 0.017,
+        "pump_head": 53.4,
+        "system_head": -15.541513437957143
+      },
+      {
+        "flow": 0.017162499999999997,
+        "pump_head": 53.1075,
+        "system_head": -13.364434951637168
+      },
+      {
+        "flow": 0.017325,
+        "pump_head": 52.815,
+        "system_head": -11.172029048877993
+      },
+      {
+        "flow": 0.0174875,
+        "pump_head": 52.5225,
+        "system_head": -8.964317549746369
+      },
+      {
+        "flow": 0.01765,
+        "pump_head": 52.230000000000004,
+        "system_head": -6.741322002160393
+      },
+      {
+        "flow": 0.017812500000000002,
+        "pump_head": 51.9375,
+        "system_head": -4.503063687714572
+      },
+      {
+        "flow": 0.017974999999999998,
+        "pump_head": 51.645,
+        "system_head": -2.249563627322655
+      },
+      {
+        "flow": 0.0181375,
+        "pump_head": 51.3525,
+        "system_head": 0.01915741332459795
+      },
+      {
+        "flow": 0.018299999999999997,
+        "pump_head": 51.06,
+        "system_head": 2.3030789184701304
+      },
+      {
+        "flow": 0.0184625,
+        "pump_head": 50.7675,
+        "system_head": 4.602180617168207
+      },
+      {
+        "flow": 0.018625,
+        "pump_head": 50.475,
+        "system_head": 6.916442478317668
+      },
+      {
+        "flow": 0.0187875,
+        "pump_head": 50.182500000000005,
+        "system_head": 9.245844705847038
+      },
+      {
+        "flow": 0.01895,
+        "pump_head": 49.89,
+        "system_head": 11.590367734043946
+      },
+      {
+        "flow": 0.019112499999999998,
+        "pump_head": 49.597500000000004,
+        "system_head": 13.949992223022512
+      },
+      {
+        "flow": 0.019275,
+        "pump_head": 49.305,
+        "system_head": 16.324699054324704
+      },
+      {
+        "flow": 0.019437499999999996,
+        "pump_head": 49.01250000000001,
+        "system_head": 18.71446932664771
+      },
+      {
+        "flow": 0.0196,
+        "pump_head": 48.72,
+        "system_head": 21.11928435169465
+      },
+      {
+        "flow": 0.0197625,
+        "pump_head": 48.4275,
+        "system_head": 23.53912565014302
+      },
+      {
+        "flow": 0.019925000000000002,
+        "pump_head": 48.135,
+        "system_head": 25.973974947725466
+      },
+      {
+        "flow": 0.02,
+        "pump_head": 48.0,
+        "system_head": 27.102808407193
+      },
+      {
+        "flow": 0.020087499999999998,
+        "pump_head": 47.75500000000001,
+        "system_head": 28.423814171419902
+      },
+      {
+        "flow": 0.02025,
+        "pump_head": 47.3,
+        "system_head": 30.88862544574327
+      },
+      {
+        "flow": 0.0204125,
+        "pump_head": 46.845,
+        "system_head": 33.36839108914746
+      },
+      {
+        "flow": 0.020575,
+        "pump_head": 46.39,
+        "system_head": 35.86309361050993
+      },
+      {
+        "flow": 0.0207375,
+        "pump_head": 45.935,
+        "system_head": 38.37271570571977
+      },
+      {
+        "flow": 0.0209,
+        "pump_head": 45.480000000000004,
+        "system_head": 40.89724025435264
+      },
+      {
+        "flow": 0.0210625,
+        "pump_head": 45.025,
+        "system_head": 43.43665031643226
+      },
+      {
+        "flow": 0.021224999999999997,
+        "pump_head": 44.57000000000001,
+        "system_head": 45.990929129276
+      },
+      {
+        "flow": 0.0213875,
+        "pump_head": 44.115,
+        "system_head": 48.56006010442108
+      },
+      {
+        "flow": 0.02155,
+        "pump_head": 43.660000000000004,
+        "system_head": 51.144026824627744
+      },
+      {
+        "flow": 0.0217125,
+        "pump_head": 43.205000000000005,
+        "system_head": 53.74281304095949
+      },
+      {
+        "flow": 0.021875,
+        "pump_head": 42.75000000000001,
+        "system_head": 56.35640266993435
+      },
+      {
+        "flow": 0.022037499999999998,
+        "pump_head": 42.29500000000001,
+        "system_head": 58.984779790746096
+      },
+      {
+        "flow": 0.0222,
+        "pump_head": 41.84,
+        "system_head": 61.62792864255563
+      },
+      {
+        "flow": 0.022362499999999997,
+        "pump_head": 41.38500000000001,
+        "system_head": 64.28583362184456
+      },
+      {
+        "flow": 0.022525,
+        "pump_head": 40.93000000000001,
+        "system_head": 66.95847927983513
+      },
+      {
+        "flow": 0.0226875,
+        "pump_head": 40.47500000000001,
+        "system_head": 69.64585031997015
+      },
+      {
+        "flow": 0.02285,
+        "pump_head": 40.02,
+        "system_head": 72.34793159545214
+      },
+      {
+        "flow": 0.023012499999999998,
+        "pump_head": 39.565000000000005,
+        "system_head": 75.06470810684101
+      },
+      {
+        "flow": 0.023175,
+        "pump_head": 39.11,
+        "system_head": 77.79616499970658
+      },
+      {
+        "flow": 0.0233375,
+        "pump_head": 38.655,
+        "system_head": 80.542287562336
+      },
+      {
+        "flow": 0.023499999999999997,
+        "pump_head": 38.20000000000002,
+        "system_head": 83.3030612234911
+      },
+      {
+        "flow": 0.0236625,
+        "pump_head": 37.745000000000005,
+        "system_head": 86.07847155022066
+      },
+      {
+        "flow": 0.023825,
+        "pump_head": 37.290000000000006,
+        "system_head": 88.8685042457176
+      },
+      {
+        "flow": 0.0239875,
+        "pump_head": 36.83500000000001,
+        "system_head": 91.67314514722601
+      },
+      {
+        "flow": 0.024149999999999998,
+        "pump_head": 36.38000000000001,
+        "system_head": 94.49238022399408
+      },
+      {
+        "flow": 0.0243125,
+        "pump_head": 35.925,
+        "system_head": 97.32619557527211
+      },
+      {
+        "flow": 0.024475,
+        "pump_head": 35.47,
+        "system_head": 100.17457742835428
+      },
+      {
+        "flow": 0.0246375,
+        "pump_head": 35.015,
+        "system_head": 103.03751213666031
+      },
+      {
+        "flow": 0.0248,
+        "pump_head": 34.56,
+        "system_head": 105.9149861778631
+      },
+      {
+        "flow": 0.0249625,
+        "pump_head": 34.105000000000004,
+        "system_head": 108.80698615205058
+      },
+      {
+        "flow": 0.025,
+        "pump_head": 34.0,
+        "system_head": 109.47643221116685
+      },
+      {
+        "flow": 0.025124999999999998,
+        "pump_head": 33.57500000000001,
+        "system_head": 111.71349877993157
+      },
+      {
+        "flow": 0.025287499999999997,
+        "pump_head": 33.022500000000015,
+        "system_head": 114.63451090107462
+      },
+      {
+        "flow": 0.02545,
+        "pump_head": 32.470000000000006,
+        "system_head": 117.57000947218752
+      },
+      {
+        "flow": 0.0256125,
+        "pump_head": 31.917500000000004,
+        "system_head": 120.51998156542955
+      },
+      {
+        "flow": 0.025775,
+        "pump_head": 31.365000000000006,
+        "system_head": 123.48441436675988
+      },
+      {
+        "flow": 0.0259375,
+        "pump_head": 30.812500000000007,
+        "system_head": 126.46329517431903
+      },
+      {
+        "flow": 0.0261,
+        "pump_head": 30.259999999999998,
+        "system_head": 129.4566113968436
+      },
+      {
+        "flow": 0.026262499999999998,
+        "pump_head": 29.70750000000001,
+        "system_head": 132.46435055211197
+      },
+      {
+        "flow": 0.026424999999999997,
+        "pump_head": 29.155000000000012,
+        "system_head": 135.48650026542256
+      },
+      {
+        "flow": 0.0265875,
+        "pump_head": 28.602500000000003,
+        "system_head": 138.52304826810087
+      },
+      {
+        "flow": 0.02675,
+        "pump_head": 28.050000000000004,
+        "system_head": 141.573982396036
+      },
+      {
+        "flow": 0.0269125,
+        "pump_head": 27.497500000000006,
+        "system_head": 144.63929058824755
+      },
+      {
+        "flow": 0.027075,
+        "pump_head": 26.945000000000007,
+        "system_head": 147.7189608854782
+      },
+      {
+        "flow": 0.0272375,
+        "pump_head": 26.3925,
+        "system_head": 150.81298142881494
+      },
+      {
+        "flow": 0.027399999999999997,
+        "pump_head": 25.84000000000001,
+        "system_head": 153.92134045833637
+      },
+      {
+        "flow": 0.0275625,
+        "pump_head": 25.2875,
+        "system_head": 157.04402631178564
+      },
+      {
+        "flow": 0.027725,
+        "pump_head": 24.735,
+        "system_head": 160.1810274232692
+      },
+      {
+        "flow": 0.0278875,
+        "pump_head": 24.182500000000005,
+        "system_head": 163.3323323219786
+      },
+      {
+        "flow": 0.02805,
+        "pump_head": 23.630000000000003,
+        "system_head": 166.49792963093878
+      },
+      {
+        "flow": 0.028212499999999998,
+        "pump_head": 23.077500000000008,
+        "system_head": 169.6778080657773
+      },
+      {
+        "flow": 0.028375,
+        "pump_head": 22.524999999999995,
+        "system_head": 172.87195643351762
+      },
+      {
+        "flow": 0.028537499999999997,
+        "pump_head": 21.97250000000001,
+        "system_head": 176.0803636313936
+      },
+      {
+        "flow": 0.0287,
+        "pump_head": 21.419999999999998,
+        "system_head": 179.30301864568733
+      },
+      {
+        "flow": 0.0288625,
+        "pump_head": 20.8675,
+        "system_head": 182.53991055058648
+      },
+      {
+        "flow": 0.029025,
+        "pump_head": 20.315000000000005,
+        "system_head": 185.79102850706366
+      },
+      {
+        "flow": 0.0291875,
+        "pump_head": 19.762499999999992,
+        "system_head": 189.0563617617742
+      },
+      {
+        "flow": 0.02935,
+        "pump_head": 19.209999999999994,
+        "system_head": 192.33589964597513
+      },
+      {
+        "flow": 0.0295125,
+        "pump_head": 18.657499999999995,
+        "system_head": 195.62963157446367
+      },
+      {
+        "flow": 0.029674999999999997,
+        "pump_head": 18.10500000000001,
+        "system_head": 198.93754704453283
+      },
+      {
+        "flow": 0.029837499999999996,
+        "pump_head": 17.55250000000001,
+        "system_head": 202.2596356349465
+      },
+      {
+        "flow": 0.03,
+        "pump_head": 17.0,
+        "system_head": 205.5958870049326
+      },
+      {
+        "flow": 0.030000000000000002,
+        "pump_head": 17.0,
+        "system_head": 205.59588700493268
+      }
+    ],
+    "note": "Illustrative duty only unless actual vendor data, viscosity corrections and system NPSH margin are verified."
+  },
+  "economics": {
+    "currency": "USD (illustrative)",
+    "rows": [
+      {
+        "label": "100 mm ID",
+        "diameter": 0.1,
+        "unboosted_outlet_pa": -9059871.988694057,
+        "boost_pa": 10059871.988694057,
+        "boosted_min_pa": 1000000.0000000077,
+        "boosted_max_pa": 12559871.988694057,
+        "velocity_m_s": 2.546479089470325,
+        "electric_kw": 282.3823716124648,
+        "energy_kwh_year": 2259058.972899718,
+        "capex": 1152610.6024254733,
+        "annual_energy": 338858.84593495773,
+        "annual_maintenance": 23052.212048509467,
+        "discounted_opex": 3553296.115667608,
+        "life_cycle_cost": 4705906.718093081,
+        "feasible": false,
+        "warnings": [
+          "An added inlet booster alone does not satisfy all modeled screening constraints.",
+          "Maximum pressure screening ceiling exceeded."
+        ]
+      },
+      {
+        "label": "125 mm ID",
+        "diameter": 0.125,
+        "unboosted_outlet_pa": -1656406.1019183388,
+        "boost_pa": 2656406.101918339,
+        "boosted_min_pa": 999999.9999999995,
+        "boosted_max_pa": 5156406.101918339,
+        "velocity_m_s": 1.6297466172610084,
+        "electric_kw": 74.565785317006,
+        "energy_kwh_year": 596526.282536048,
+        "capex": 1099669.9968409245,
+        "annual_energy": 89478.9423804072,
+        "annual_maintenance": 21993.39993681849,
+        "discounted_opex": 1094451.8887241692,
+        "life_cycle_cost": 2194121.8855650937,
+        "feasible": true,
+        "warnings": []
+      },
+      {
+        "label": "150 mm ID",
+        "diameter": 0.15,
+        "unboosted_outlet_pa": 601796.5551594843,
+        "boost_pa": 398203.44484051573,
+        "boosted_min_pa": 1000000.0000000009,
+        "boosted_max_pa": 2898203.444840516,
+        "velocity_m_s": 1.1317684842090334,
+        "electric_kw": 11.17764055692676,
+        "energy_kwh_year": 89421.12445541407,
+        "capex": 1171495.0068232643,
+        "annual_energy": 13413.16866831211,
+        "annual_maintenance": 23429.900136465287,
+        "discounted_opex": 361730.680468101,
+        "life_cycle_cost": 1533225.6872913653,
+        "feasible": true,
+        "warnings": []
+      },
+      {
+        "label": "160 mm ID",
+        "diameter": 0.16,
+        "unboosted_outlet_pa": 1034279.7671051613,
+        "boost_pa": 0.0,
+        "boosted_min_pa": 1034279.7671051613,
+        "boosted_max_pa": 2500000.0,
+        "velocity_m_s": 0.9947183943243457,
+        "electric_kw": 0.0,
+        "energy_kwh_year": 0.0,
+        "capex": 1230000,
+        "annual_energy": 0.0,
+        "annual_maintenance": 24600.0,
+        "discounted_opex": 241526.42622325252,
+        "life_cycle_cost": 1471526.4262232524,
+        "feasible": true,
+        "warnings": []
+      },
+      {
+        "label": "175 mm ID",
+        "diameter": 0.175,
+        "unboosted_outlet_pa": 1452552.1756677295,
+        "boost_pa": 0.0,
+        "boosted_min_pa": 1452552.1756677295,
+        "boosted_max_pa": 2500000.0,
+        "velocity_m_s": 0.8315033761535757,
+        "electric_kw": 0.0,
+        "energy_kwh_year": 0.0,
+        "capex": 1320000,
+        "annual_energy": 0.0,
+        "annual_maintenance": 26400.0,
+        "discounted_opex": 259199.09155666127,
+        "life_cycle_cost": 1579199.0915566613,
+        "feasible": true,
+        "warnings": []
+      },
+      {
+        "label": "200 mm ID",
+        "diameter": 0.2,
+        "unboosted_outlet_pa": 1823767.9245492711,
+        "boost_pa": 0.0,
+        "boosted_min_pa": 1682840.558756601,
+        "boosted_max_pa": 2500000.0,
+        "velocity_m_s": 0.6366197723675813,
+        "electric_kw": 0.0,
+        "energy_kwh_year": 0.0,
+        "capex": 1500000,
+        "annual_energy": 0.0,
+        "annual_maintenance": 30000.0,
+        "discounted_opex": 294544.42222347873,
+        "life_cycle_cost": 1794544.4222234788,
+        "feasible": true,
+        "warnings": []
+      },
+      {
+        "label": "250 mm ID",
+        "diameter": 0.25,
+        "unboosted_outlet_pa": 2099627.321919262,
+        "boost_pa": 0.0,
+        "boosted_min_pa": 1753376.546711425,
+        "boosted_max_pa": 2500000.0,
+        "velocity_m_s": 0.4074366543152521,
+        "electric_kw": 0.0,
+        "energy_kwh_year": 0.0,
+        "capex": 1920000,
+        "annual_energy": 0.0,
+        "annual_maintenance": 38400.0,
+        "discounted_opex": 377016.86044605274,
+        "life_cycle_cost": 2297016.8604460526,
+        "feasible": true,
+        "warnings": []
+      }
+    ],
+    "best": {
+      "label": "160 mm ID",
+      "diameter": 0.16,
+      "unboosted_outlet_pa": 1034279.7671051613,
+      "boost_pa": 0.0,
+      "boosted_min_pa": 1034279.7671051613,
+      "boosted_max_pa": 2500000.0,
+      "velocity_m_s": 0.9947183943243457,
+      "electric_kw": 0.0,
+      "energy_kwh_year": 0.0,
+      "capex": 1230000,
+      "annual_energy": 0.0,
+      "annual_maintenance": 24600.0,
+      "discounted_opex": 241526.42622325252,
+      "life_cycle_cost": 1471526.4262232524,
+      "feasible": true,
+      "warnings": []
+    }
+  },
+  "multiphase": {
+    "density": 789.0,
+    "viscosity": 0.0076514999999999994,
+    "outlet_pa": 1026332.6647272211,
+    "friction_pa": 1236871.3699337374,
+    "elevation_pa": 232202.69999999998,
+    "minor_pa": 4593.26533903951,
+    "min_pa": 1026332.6647272211,
+    "warnings": [
+      "No-slip, frozen in-situ phase fractions and properties. Gas expansion/slip and real multiphase pump behavior are omitted. Not a design or capacity result."
+    ],
+    "profile": [
+      {
+        "distance_m": 0.0,
+        "elevation_m": 0.0,
+        "pressure_pa": 2500000.0,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "inlet"
+      },
+      {
+        "distance_m": 200.0,
+        "elevation_m": 4.25,
+        "pressure_pa": 2448652.157648577,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 400.0,
+        "elevation_m": 8.5,
+        "pressure_pa": 2397304.315297154,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 600.0,
+        "elevation_m": 12.75,
+        "pressure_pa": 2345956.4729457307,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 800.0,
+        "elevation_m": 17.0,
+        "pressure_pa": 2294608.6305943076,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 1000.0,
+        "elevation_m": 21.25,
+        "pressure_pa": 2243260.7882428844,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 1200.0,
+        "elevation_m": 25.5,
+        "pressure_pa": 2191912.9458914613,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 1400.0,
+        "elevation_m": 29.75,
+        "pressure_pa": 2140565.103540038,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 1600.0,
+        "elevation_m": 34.0,
+        "pressure_pa": 2089217.2611886153,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 1800.0,
+        "elevation_m": 38.25,
+        "pressure_pa": 2037869.4188371925,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 2000.0,
+        "elevation_m": 42.5,
+        "pressure_pa": 1986521.5764857696,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 2200.0,
+        "elevation_m": 46.75,
+        "pressure_pa": 1935173.7341343467,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 2400.0,
+        "elevation_m": 51.0,
+        "pressure_pa": 1883825.8917829238,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 2600.0,
+        "elevation_m": 55.25,
+        "pressure_pa": 1832478.049431501,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 2800.0,
+        "elevation_m": 59.5,
+        "pressure_pa": 1781130.207080078,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 3000.0,
+        "elevation_m": 63.75,
+        "pressure_pa": 1729782.3647286552,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 3200.0,
+        "elevation_m": 68.0,
+        "pressure_pa": 1678434.5223772323,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 3400.0,
+        "elevation_m": 72.25,
+        "pressure_pa": 1627086.6800258094,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 3600.0,
+        "elevation_m": 76.5,
+        "pressure_pa": 1575738.8376743866,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 3800.0,
+        "elevation_m": 80.75,
+        "pressure_pa": 1524390.9953229637,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 4000.0,
+        "elevation_m": 85.0,
+        "pressure_pa": 1473043.1529715408,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 4000.0,
+        "elevation_m": 85.0,
+        "pressure_pa": 1471527.2079377028,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Rising section",
+        "event": "fittings / exit"
+      },
+      {
+        "distance_m": 4000.0,
+        "elevation_m": 85.0,
+        "pressure_pa": 1471642.1791311414,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "diameter change"
+      },
+      {
+        "distance_m": 4300.0,
+        "elevation_m": 81.75,
+        "pressure_pa": 1476471.937800156,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 4600.0,
+        "elevation_m": 78.5,
+        "pressure_pa": 1481301.6964691705,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 4900.0,
+        "elevation_m": 75.25,
+        "pressure_pa": 1486131.455138185,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 5200.0,
+        "elevation_m": 72.0,
+        "pressure_pa": 1490961.2138071996,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 5500.0,
+        "elevation_m": 68.75,
+        "pressure_pa": 1495790.9724762142,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 5800.0,
+        "elevation_m": 65.5,
+        "pressure_pa": 1500620.7311452287,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 6100.0,
+        "elevation_m": 62.25,
+        "pressure_pa": 1505450.4898142433,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 6400.0,
+        "elevation_m": 59.0,
+        "pressure_pa": 1510280.2484832578,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 6700.0,
+        "elevation_m": 55.75,
+        "pressure_pa": 1515110.0071522724,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 7000.0,
+        "elevation_m": 52.5,
+        "pressure_pa": 1519939.765821287,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 7300.0,
+        "elevation_m": 49.25,
+        "pressure_pa": 1524769.5244903015,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 7600.0,
+        "elevation_m": 46.0,
+        "pressure_pa": 1529599.283159316,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 7900.0,
+        "elevation_m": 42.75,
+        "pressure_pa": 1534429.0418283306,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 8200.0,
+        "elevation_m": 39.5,
+        "pressure_pa": 1539258.8004973452,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 8500.0,
+        "elevation_m": 36.25,
+        "pressure_pa": 1544088.5591663597,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 8800.0,
+        "elevation_m": 33.0,
+        "pressure_pa": 1548918.3178353743,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 9100.0,
+        "elevation_m": 29.75,
+        "pressure_pa": 1553748.0765043888,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 9400.0,
+        "elevation_m": 26.5,
+        "pressure_pa": 1558577.8351734034,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 9700.0,
+        "elevation_m": 23.25,
+        "pressure_pa": 1563407.593842418,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 10000.0,
+        "elevation_m": 20.0,
+        "pressure_pa": 1568237.3525114325,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 10000.0,
+        "elevation_m": 20.0,
+        "pressure_pa": 1566675.977240069,
+        "temperature_c": 40.0,
+        "velocity_m_s": 0.9947183943243457,
+        "reynolds": 16411.585976541253,
+        "friction_factor": 0.02777111924001019,
+        "segment": "Valley section",
+        "event": "fittings / exit"
+      },
+      {
+        "distance_m": 10000.0,
+        "elevation_m": 20.0,
+        "pressure_pa": 1566561.0060466304,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "diameter change"
+      },
+      {
+        "distance_m": 10250.0,
+        "elevation_m": 20.5,
+        "pressure_pa": 1539625.386232352,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 10500.0,
+        "elevation_m": 21.0,
+        "pressure_pa": 1512689.7664180733,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 10750.0,
+        "elevation_m": 21.5,
+        "pressure_pa": 1485754.1466037948,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 11000.0,
+        "elevation_m": 22.0,
+        "pressure_pa": 1458818.5267895162,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 11250.0,
+        "elevation_m": 22.5,
+        "pressure_pa": 1431882.9069752377,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 11500.0,
+        "elevation_m": 23.0,
+        "pressure_pa": 1404947.287160959,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 11750.0,
+        "elevation_m": 23.5,
+        "pressure_pa": 1378011.6673466805,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 12000.0,
+        "elevation_m": 24.0,
+        "pressure_pa": 1351076.047532402,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 12250.0,
+        "elevation_m": 24.5,
+        "pressure_pa": 1324140.4277181234,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 12500.0,
+        "elevation_m": 25.0,
+        "pressure_pa": 1297204.8079038449,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 12750.0,
+        "elevation_m": 25.5,
+        "pressure_pa": 1270269.1880895663,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 13000.0,
+        "elevation_m": 26.0,
+        "pressure_pa": 1243333.5682752877,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 13250.0,
+        "elevation_m": 26.5,
+        "pressure_pa": 1216397.9484610092,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 13500.0,
+        "elevation_m": 27.0,
+        "pressure_pa": 1189462.3286467306,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 13750.0,
+        "elevation_m": 27.5,
+        "pressure_pa": 1162526.708832452,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 14000.0,
+        "elevation_m": 28.0,
+        "pressure_pa": 1135591.0890181735,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 14250.0,
+        "elevation_m": 28.5,
+        "pressure_pa": 1108655.469203895,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 14500.0,
+        "elevation_m": 29.0,
+        "pressure_pa": 1081719.8493896164,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 14750.0,
+        "elevation_m": 29.5,
+        "pressure_pa": 1054784.2295753378,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 15000.0,
+        "elevation_m": 30.0,
+        "pressure_pa": 1027848.6097610592,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "pipe"
+      },
+      {
+        "distance_m": 15000.0,
+        "elevation_m": 30.0,
+        "pressure_pa": 1026332.6647272211,
+        "temperature_c": 40.0,
+        "velocity_m_s": 1.1317684842090334,
+        "reynolds": 17505.69170831067,
+        "friction_factor": 0.02738755940285392,
+        "segment": "Separator section",
+        "event": "fittings / exit"
+      }
+    ]
+  },
+  "pvt": {
+    "api": 35.0,
+    "reference_density": 849.0135975975976,
+    "estimated_density": 836.2822219660297
+  }
+}

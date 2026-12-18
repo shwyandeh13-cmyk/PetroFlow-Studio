@@ -1,0 +1,3 @@
+case_id,source_and_version,reference_pressure_basis,model_outlet_barg,external_outlet_barg,external_minimum_barg,external_temperature_c,notes
+base_original,,gauge,6.823546501597,,,,Awaiting genuine HYSYS or field result
+thermal_route,,gauge,7.740032320966,,,,Awaiting genuine HYSYS or field result

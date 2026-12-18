@@ -1,0 +1,8 @@
+diameter,pipe_cost_per_m,installation_cost_per_m,label
+0.1,28,34,100 mm ID
+0.125,35,34,125 mm ID
+0.15,43,34,150 mm ID
+0.16,48,34,160 mm ID
+0.175,54,34,175 mm ID
+0.2,66,34,200 mm ID
+0.25,94,34,250 mm ID

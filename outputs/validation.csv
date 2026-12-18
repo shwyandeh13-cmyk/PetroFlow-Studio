@@ -1,0 +1,7 @@
+check,computed,reference,absolute_tolerance,unit,pass
+Original v1.0 outlet regression (independent recorded value),6.82354650159699,6.823546501597,1e-08,bar,True
+Laminar Hagen–Poiseuille analytic pressure loss,6036.098582448178,6036.0985824481795,1e-06,Pa,True
+Colebrook equation residual,8.881784197001252e-16,0.0,1e-10,dimensionless,True
+Mechanical pressure balance closure,9.313225746154785e-10,0.0,1e-06,Pa,True
+Closed-form heat-loss solution,28.707060238242725,28.707060238242715,1e-09,°C,True
+Original unboosted outlet target root,0.017575287632644175,0.0175752875964,1e-09,m³/s,True

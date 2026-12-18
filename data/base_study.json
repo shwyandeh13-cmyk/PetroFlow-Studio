@@ -1,0 +1,174 @@
+{
+  "case": {
+    "flow": 0.02,
+    "inlet_pa": 2500000.0,
+    "required_pa": 1000000.0,
+    "fluid": {
+      "density": 850.0,
+      "viscosity": 0.01,
+      "reference_temperature_c": 40.0,
+      "viscosity_beta": 0.035,
+      "heat_capacity": 2000.0,
+      "phase_limit_abs_pa": 101325.0,
+      "name": "Crude oil"
+    },
+    "segments": [
+      {
+        "length": 15000.0,
+        "diameter": 0.15,
+        "roughness": 4.5e-05,
+        "elevation_change": 30.0,
+        "minor_k": 10.0,
+        "ambient_c": 20.0,
+        "heat_transfer_u": 0.0,
+        "pump_head_m": 0.0,
+        "pump_efficiency": 0.75,
+        "name": "Main line"
+      }
+    ],
+    "inlet_temperature_c": 40.0,
+    "friction_method": "swamee-jain",
+    "thermal": false,
+    "pump_efficiency": 0.75,
+    "motor_efficiency": 0.95,
+    "min_pressure_pa": 0.0,
+    "max_pressure_pa": 6000000.0,
+    "max_velocity": 3.0,
+    "gravity": 9.81,
+    "steps_per_segment": 20
+  },
+  "pump": {
+    "name": "Illustrative centrifugal curve (not vendor data)",
+    "series": 1,
+    "parallel": 1,
+    "vapor_abs_pa": 101325.0,
+    "npsh_margin_m": 1.0,
+    "points": [
+      {
+        "flow": 0.004,
+        "head": 68,
+        "efficiency": 0.44,
+        "npshr": 2.0
+      },
+      {
+        "flow": 0.01,
+        "head": 64,
+        "efficiency": 0.62,
+        "npshr": 2.2
+      },
+      {
+        "flow": 0.015,
+        "head": 57,
+        "efficiency": 0.74,
+        "npshr": 2.6
+      },
+      {
+        "flow": 0.02,
+        "head": 48,
+        "efficiency": 0.79,
+        "npshr": 3.2
+      },
+      {
+        "flow": 0.025,
+        "head": 34,
+        "efficiency": 0.74,
+        "npshr": 4.0
+      },
+      {
+        "flow": 0.03,
+        "head": 17,
+        "efficiency": 0.58,
+        "npshr": 5.5
+      }
+    ]
+  },
+  "economics": {
+    "electricity_per_kwh": 0.15,
+    "operating_hours": 8000,
+    "years": 20,
+    "discount_rate": 0.08,
+    "annual_maintenance_fraction": 0.02,
+    "pump_fixed_cost": 8000,
+    "pump_cost_per_kw": 800,
+    "currency": "USD (illustrative)"
+  },
+  "diameters": [
+    {
+      "diameter": 0.1,
+      "pipe_cost_per_m": 28,
+      "installation_cost_per_m": 34,
+      "label": "100 mm ID"
+    },
+    {
+      "diameter": 0.125,
+      "pipe_cost_per_m": 35,
+      "installation_cost_per_m": 34,
+      "label": "125 mm ID"
+    },
+    {
+      "diameter": 0.15,
+      "pipe_cost_per_m": 43,
+      "installation_cost_per_m": 34,
+      "label": "150 mm ID"
+    },
+    {
+      "diameter": 0.16,
+      "pipe_cost_per_m": 48,
+      "installation_cost_per_m": 34,
+      "label": "160 mm ID"
+    },
+    {
+      "diameter": 0.175,
+      "pipe_cost_per_m": 54,
+      "installation_cost_per_m": 34,
+      "label": "175 mm ID"
+    },
+    {
+      "diameter": 0.2,
+      "pipe_cost_per_m": 66,
+      "installation_cost_per_m": 34,
+      "label": "200 mm ID"
+    },
+    {
+      "diameter": 0.25,
+      "pipe_cost_per_m": 94,
+      "installation_cost_per_m": 34,
+      "label": "250 mm ID"
+    }
+  ],
+  "phases": [
+    {
+      "fraction": 0.75,
+      "density": 850,
+      "viscosity": 0.01,
+      "name": "oil"
+    },
+    {
+      "fraction": 0.15,
+      "density": 1000,
+      "viscosity": 0.001,
+      "name": "water"
+    },
+    {
+      "fraction": 0.1,
+      "density": 15,
+      "viscosity": 1.5e-05,
+      "name": "gas"
+    }
+  ],
+  "pvt": {
+    "api": 35.0,
+    "pressure_abs_pa": 2600000.0,
+    "ref_pressure_abs_pa": 101325.0,
+    "compressibility_pa_inv": 8e-10,
+    "temperature_c": 40.0,
+    "reference_c": 15.56,
+    "expansion_k_inv": 0.0007
+  },
+  "sensitivity": {
+    "parameter": "flow",
+    "min": 0.0,
+    "max": 0.04,
+    "samples": 41
+  }
+}
